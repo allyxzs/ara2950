@@ -1,0 +1,26 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (tests only; no dependencies are required)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Local data and exports
+*.local.json
+exports/
+backups/
+
+# Logs and temporary files
+*.log
+tmp/
+.temp/
